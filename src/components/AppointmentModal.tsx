@@ -8,7 +8,7 @@ export default function AppointmentModal({ appointment, onClose, onUpdate }: { a
   const [requestedTime, setRequestedTime] = useState(
     formatInTimeZone(new Date(appointment.requested_time), 'Europe/Kyiv', "yyyy-MM-dd'T'HH:mm")
   );
-
+corobka
   const handleUpdate = async () => {
     await supabase.from('appointments').update({ 
         status, 
